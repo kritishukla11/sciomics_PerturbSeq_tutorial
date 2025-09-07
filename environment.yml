@@ -1,0 +1,19 @@
+name: perturb-seq
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - jupyter
+  - numpy
+  - pandas
+  - scanpy
+  - anndata
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scipy
+  - requests
+  - pip
+  - pip:
+      # add optional pip-only dependencies here if needed
